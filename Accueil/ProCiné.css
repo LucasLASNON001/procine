@@ -4,6 +4,7 @@ overflow-y: scroll;
 }
 body
 {
+margin: 0;
 background-image: url("../Logo PNG/fond_site.png");
 background-size: cover;
 background-position: center;
@@ -14,63 +15,57 @@ background-attachment: fixed;
 {
 min-height: 100vh;
 }
-html>body #page
-{
-height: auto;
-}
 header
 {
-margin: 0em 3% 1% 0.05%;
-padding: 0em 0 0.05em 0;
-font-size: 200%;
-border-radius: 25px;
+display: flex;
+align-items: center;
+padding: 0 2%;
 }
-h2
+nav
 {
-font-family: "Cinzel", Arial, Helvetica, sans-serif;
-text-align: left;
+margin: auto;
+text-align: center;
+font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
+}
+nav a
+{
+display: inline-block;
 color: #ffffff;
-font-size: 400%;
-margin-left: 50px;
+text-decoration: none;
+margin: 5px 10px;
+}
+.accueil
+{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 50px;
+width: 90%;
+max-width: 1240px;
+margin: 55px auto;
+}
+.bienvenue
+{
+width: 38%;
+font-family: "Cinzel", Arial, Helvetica, sans-serif;
+}
+.bienvenue p
+{
+color: #ffffff;
+font-size: 46px;
+font-weight: bold;
+margin: 0;
 }
 h1
 {
-font-family: "Cinzel", Arial, Helvetica, sans-serif;
-text-align: left;
 color: #FF8A00;
-font-size: 600%;
-margin-top: -60px;
-margin-left: 50px;
-}
-bn
-{
-font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
-text-align: center;
-color: #ffffff;
-font-size: 100%;
-position: absolute;
-top: 20px;
-left: 40%;
-}
-a
-{
-color: #ffffff;
-text-decoration: none;
-margin-right: 20px;
-}
-header .logo
-{
-float: left;
-margin-top: -30px;
-margin-bottom: 0px;
-margin-left: 1%;
-display: block;
+font-size: 88px;
+margin: 0;
 }
 .film-accueil
 {
-float: right;
-width: 400px;
-margin: 50px 50px 0 30px;
+width: 56%;
+max-width: 660px;
 color: #ffffff;
 text-align: center;
 font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
@@ -78,28 +73,45 @@ font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
 .film-accueil img
 {
 display: block;
-width: 125%;
-margin-left: -12.5%;
+width: 100%;
 height: auto;
 }
-.film-accueil h3
+.film-accueil h2
 {
-font-size: 20px;
-font-weight: normal;
-margin: 10px 0 2px;
+font-size: 36px;
+margin: 14px 0 4px;
 }
-.film-accueil p
+.date-sortie
 {
-font-size: 16px;
+font-size: 18px;
 margin: 0;
 }
 @media (max-width: 900px)
 {
-.film-accueil
+header
 {
-float: none;
-width: 80%;
-max-width: 400px;
+flex-direction: column;
+}
+.accueil
+{
+flex-direction: column;
+gap: 28px;
 margin: 30px auto;
+}
+.bienvenue, .film-accueil
+{
+width: 100%;
+}
+.bienvenue
+{
+text-align: center;
+}
+.bienvenue p, .film-accueil h2
+{
+font-size: 30px;
+}
+h1
+{
+font-size: 58px;
 }
 }
