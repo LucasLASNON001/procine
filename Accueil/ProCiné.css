@@ -4,7 +4,6 @@ overflow-y: scroll;
 }
 body
 {
-margin: 0;
 background-image: url("../Logo PNG/fond_site.png");
 background-size: cover;
 background-position: center;
@@ -15,57 +14,45 @@ background-attachment: fixed;
 {
 min-height: 100vh;
 }
-header
+h2
 {
-display: flex;
-align-items: center;
-padding: 0 2%;
-}
-nav
-{
-margin: auto;
-text-align: center;
-font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
-}
-nav a
-{
-display: inline-block;
-color: #ffffff;
-text-decoration: none;
-margin: 5px 10px;
-}
-.accueil
-{
-display: flex;
-justify-content: center;
-align-items: center;
-gap: 50px;
-width: 90%;
-max-width: 1240px;
-margin: 55px auto;
-}
-.bienvenue
-{
-width: 38%;
 font-family: "Cinzel", Arial, Helvetica, sans-serif;
-}
-.bienvenue p
-{
+text-align: left;
 color: #ffffff;
-font-size: 46px;
-font-weight: bold;
-margin: 0;
+font-size: 400%;
+margin-left: 50px;
 }
 h1
 {
+font-family: "Cinzel", Arial, Helvetica, sans-serif;
+text-align: left;
 color: #FF8A00;
-font-size: 88px;
-margin: 0;
+font-size: 600%;
+margin-top: -60px;
+margin-left: 50px;
+}
+nav
+{
+font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
+text-align: center;
+color: #ffffff;
+font-size: 100%;
+position: absolute;
+top: 20px;
+left: 40%;
+}
+a
+{
+color: #ffffff;
+text-decoration: none;
+margin-right: 20px;
 }
 .film-accueil
 {
-width: 56%;
+float: right;
+width: 49%;
 max-width: 660px;
+margin: 50px 7% 0 30px;
 color: #ffffff;
 text-align: center;
 font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
@@ -76,42 +63,49 @@ display: block;
 width: 100%;
 height: auto;
 }
-.film-accueil h2
+.film-accueil h3
 {
 font-size: 36px;
-margin: 14px 0 4px;
+margin: 12px 0 4px;
 }
-.date-sortie
+.film-accueil p
 {
-font-size: 18px;
+font-size: 16px;
 margin: 0;
 }
-@media (max-width: 900px)
+@media (max-width: 1050px)
 {
-header
+.film-accueil
 {
-flex-direction: column;
-}
-.accueil
-{
-flex-direction: column;
-gap: 28px;
+float: none;
+width: 85%;
 margin: 30px auto;
 }
-.bienvenue, .film-accueil
-{
-width: 100%;
 }
-.bienvenue
+@media (max-width: 600px)
 {
-text-align: center;
+nav
+{
+position: static;
 }
-.bienvenue p, .film-accueil h2
+nav a
 {
-font-size: 30px;
+display: inline-block;
+margin: 5px;
+}
+.film-accueil h3
+{
+font-size: 28px;
+}
+h2
+{
+font-size: 10vw;
+margin-left: 5%;
 }
 h1
 {
-font-size: 58px;
+font-size: 16vw;
+margin-top: -0.5em;
+margin-left: 5%;
 }
 }
